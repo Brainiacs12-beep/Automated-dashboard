@@ -43,7 +43,7 @@ Businesses collect a lot of sales data but often struggle to read it quickly. Th
 ## Screenshots
 
 ### Final Dashboard
-![Dashboard](screenshots/dashboard.png)
+![Dashboard](screenshots/newplot.png)
 
 ## Future Improvements
 - Connect an LLM API (OpenAI or Gemini) for AI-generated insights
